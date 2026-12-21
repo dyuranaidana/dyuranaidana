@@ -1,4 +1,4 @@
-# Hi, I'm Aidana 👋
+<p align="center"><img src="banner.svg" width="100%" alt="Hi, I'm Aidana — UI/UX design · app development"/></p>
 
 20 y.o. student from 🇰🇬 Kyrgyzstan, now studying in Korea. Interested in **UI/UX design** and **app development**.
 
