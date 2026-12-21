@@ -23,5 +23,11 @@ A soft, glassy online store concept made in Figma: 17 screens, 11 product pages,
 **[Women's Health Helper](https://github.com/dyuranaidana/womens-health)**
 A small Node.js server: upload a lab test photo or PDF, and Claude reads the values and suggests foods and breakfast ideas.
 
+## 🧴 Web app
+**[Skincare Checker · 스킨케어 성분 체커](https://github.com/dyuranaidana/skincare-checker)** · [Live demo](https://dyuranaidana.github.io/skincare-checker/)
+Paste a skincare ingredient list (Korean or English) and see the active ingredients, possible irritants and risky combinations. Designed in Figma, built with HTML, CSS and vanilla JavaScript.
+
+[![Skincare Checker](https://raw.githubusercontent.com/dyuranaidana/skincare-checker/main/docs/cover.png)](https://github.com/dyuranaidana/skincare-checker)
+
 ## 🛠 Tools
-Figma · Flextudio (low-code) · JavaScript · Node.js
+Figma · Flextudio (low-code) · HTML · CSS · JavaScript · Node.js
