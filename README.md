@@ -4,7 +4,7 @@
 
 - 🎓 3rd-year student at **Inha Technical College** (Incheon, Korea)
 - 💼 Intern at **YoungLimWon Soft Lab** (Seoul), low-code app development
-- 🌍 Languages: Kyrgyz (native) · Russian (fluent) · English (intermediate, B1) · Korean (intermediate)
+- 🌍 Languages: Kyrgyz (native) · Russian (fluent) · English (intermediate, B1) · Korean (intermediate,3급)
 
 ## 💼 Experience & certificates
 
