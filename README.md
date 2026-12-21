@@ -1,6 +1,17 @@
 # Hi, I'm Aidana 👋
 
-Student exploring **UI/UX design** and small **AI-powered apps**.
+20 y.o. student from 🇰🇬 Kyrgyzstan, now studying in Korea. Interested in **UI/UX design** and **app development**.
+
+- 🎓 3rd-year student at **Inha Technical College** (Incheon, Korea)
+- 💼 Intern at **YoungLimWon Soft Lab** (Seoul), low-code app development
+- 🌍 Languages: Kyrgyz (native) · Russian (fluent) · English (intermediate, B1) · Korean (intermediate)
+
+## 💼 Experience & certificates
+
+| | Where | When |
+|---|---|---|
+| **App Development Internship Program** (low-code platform Flextudio) | YoungLimWon Soft Lab, Seoul | Aug 11–21, 2025 |
+| **Low-Code based Mobile Application Development Course for Global**, 40 hours | Software Korea | Aug 5–9, 2025 |
 
 ## 🎨 Design
 **[CLIO — Beauty E-commerce Concept](https://github.com/dyuranaidana/clio-landing-concept)**
@@ -13,4 +24,4 @@ A soft, glassy online store concept made in Figma: 17 screens, 11 product pages,
 A small Node.js server: upload a lab test photo or PDF, and Claude reads the values and suggests foods and breakfast ideas.
 
 ## 🛠 Tools
-Figma · JavaScript · Node.js
+Figma · Flextudio (low-code) · JavaScript · Node.js
